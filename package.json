@@ -1,0 +1,7 @@
+{
+  "name": "photo-gallery-properties",
+  "type": "module",
+  "dependencies": {
+    "hono": "^4.6.0"
+  }
+}
